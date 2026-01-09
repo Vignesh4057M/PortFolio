@@ -1,0 +1,32 @@
+.contact{
+    padding: 20px 20px;
+    background-color: rgb(0, 0, 34); 
+    color: white;
+    text-align: center;
+}
+
+.contact-title{
+    font-size: 32px;
+    color: skyblue;
+    margin-bottom: 15px;
+}
+
+.contact-text{
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.contact-links{
+    margin-top: 30px;
+}
+
+.contact-links a{
+    margin: 0 15px;
+    color: skyblue;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
