@@ -1,6 +1,6 @@
 .contact{
     padding: 20px 20px;
-    background-color: rgb(0, 0, 34); 
+    background-color:rgb(0, 0, 34); 
     color: white;
     text-align: center;
 }
@@ -29,4 +29,113 @@
 
 .contact-links a:hover {
     text-decoration: underline;
+}
+.contact {
+    padding: 80px 20px;
+    background: rgb(0, 0, 34);
+    color: white;
+    text-align: center;
+}
+
+.contact-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #00d4ff;
+}
+
+.contact-text {
+    margin-bottom: 40px;
+    color: #ccc;
+}
+
+/* Layout */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Info */
+.contact-info {
+    max-width: 300px;
+    text-align: left;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.contact-links {
+    margin-top: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+.contact-links a {
+    text-decoration: none;
+    color: #00d4ff;
+    border: 1px solid #00d4ff;
+    padding: 6px 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: #00d4ff;
+    color: black;
+}
+
+/* Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 320px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: #1f1f3a;
+    color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #aaa;
+}
+
+/* Button */
+.contact-form button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #00d4ff;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: transparent;
+    color: #00d4ff;
+    border: 1px solid #00d4ff;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
 }

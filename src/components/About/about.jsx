@@ -1,36 +1,48 @@
 import React from 'react'
+import resume from '../../assets/PDF/Vignesh_Mern_Stack_developer.pdf'
 import './about.css'
 
-const about = () => {
+const About = () => {
   return (
-    <div className='about'>
-        <h2 className='about-title'>About Me</h2>
+    <section id="about" className="about">
+      <h2 className="about-title">About Me</h2>
 
-        <div className="about-content">
-  <p>
-    I’m Vignesh M, a Computer Science Engineering graduate and an entry-level
-    MERN Stack Developer with hands-on experience in building responsive and
-    scalable web applications.
-  </p>
+      <div className="about-content">
+        <p>
+          I’m Vignesh M, a Computer Science Engineering graduate with a strong
+          interest in full-stack web development using the MERN stack.
+        </p>
 
-  <p>
-    I have worked with HTML, CSS, JavaScript, React.js on the frontend and
-    Node.js, Express.js, and MongoDB on the backend. I’ve completed real-world
-    projects and internships where I developed UI components, integrated APIs,
-    and focused on clean, maintainable code.
-  </p>
+        <p>
+          I have hands-on experience in building web applications using MongoDB,
+          Express.js, React.js, and Node.js, along with a solid foundation in
+          HTML, CSS, and JavaScript.
+        </p>
 
-  <p>
-    I also have UI/UX design experience using Adobe XD, which helps me build
-    applications that are not only functional but also user-friendly.
-    My goal is to grow as a full-stack developer and contribute to impactful
-    products in a challenging development environment.
-  </p>
-</div>
+        <p>
+          I have developed projects like an E-Ration Shop system for managing
+          stock and shop details, and a Gesture Recognition application using
+          Python, OpenCV, and TensorFlow to enable communication through sign
+          language.
+        </p>
 
-      
-    </div>
+        <p>
+          I also have experience in UI/UX design using Adobe XD and have completed
+          internships in UI/UX design and MERN stack development, where I gained
+          practical exposure to real-world development workflows.
+        </p>
+
+        <p>
+          I focus on building simple, efficient, and user-friendly applications
+          while continuously improving my development and problem-solving skills.
+        </p>
+      </div>
+      <div className='home-button'>
+            <a href={resume} className='viewbtn'> View Resume</a>
+            <a href={resume}  className='downloadbtn'>Download Resume</a>
+          </div>
+    </section>
   )
 }
 
-export default about
+export default About

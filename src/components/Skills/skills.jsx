@@ -1,36 +1,64 @@
 import React from 'react'
 import './skills.css'
 
-const skills = () => {
+const Skills = () => {
   return (
-    <div className='skills'>
-        <h2 className='skills-title'>My Skills</h2>
+    <section id="skills" className="skills">
+      <h2 className="skills-title">My Skills</h2>
 
-        <div className='skills-container'>
-            <div className='skills-card'>
-                <h3>Frontend</h3>
-                <p>HTML , CSS , JavaScript , React</p>
-                <a href="https://vignesh4057m.github.io/REACTTASKS/">Frontend</a>
-            </div>
+      <div className="skills-container">
 
-            <div className='skills-card'>
-                <h3>Backend</h3>
-                <p>Node.js , Express.js</p>
-            </div>
-
-            <div className='skills-card'>
-                <h3>Database</h3>
-                <p>MongoDB</p>
-            </div>
-
-            <div className='skills-card'>
-                <h3>Tools</h3>
-                <p>GitHub , VS Code</p>
-            </div>
+        {/* Frontend */}
+        <div className="skills-card">
+          <h3>Frontend Development</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React.js</li>
+          </ul>
         </div>
-      
-    </div>
+
+        {/* Backend */}
+        <div className="skills-card">
+          <h3>Backend Development</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+          </ul>
+        </div>
+
+        {/* Database */}
+        <div className="skills-card">
+          <h3>Database</h3>
+          <ul>
+            <li>MongoDB</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+
+        {/* Programming */}
+        <div className="skills-card">
+          <h3>Programming Languages</h3>
+          <ul>
+            <li>Python</li>
+            <li>C</li>
+          </ul>
+        </div>
+
+        {/* Tools & Design */}
+        <div className="skills-card">
+          <h3>Tools & Design</h3>
+          <ul>
+            <li>GitHub</li>
+            <li>VS Code</li>
+            <li>Adobe XD (UI/UX)</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
   )
 }
 
-export default skills
+export default Skills
